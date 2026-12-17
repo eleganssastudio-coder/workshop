@@ -163,6 +163,18 @@ footer a{ color:rgba(253,246,238,.6); text-decoration:none; margin:0 8px; }
 }
 .voucher-note{ font-size:12px; color:var(--muted); margin-top:8px; line-height:1.5; }
 
+
+.price-line{ margin-top:12px; font-family:"Playfair Display",serif; font-size:24px; color:var(--dark); }
+.price-line small{ display:block; font-family:Lato,sans-serif; font-size:14px; color:var(--muted); margin-top:4px; }
+.price-summary{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:20px; text-align:center; }
+.price-summary div{ background:var(--bg); border-radius:12px; padding:12px 6px; }
+.price-summary b{ display:block; font-family:"Playfair Display",serif; font-size:22px; color:var(--dark); }
+.price-summary span{ font-size:12px; color:var(--muted); line-height:1.4; display:block; margin-top:2px; }
+.price-summary .now{ background:var(--dark); }
+.price-summary .now b,.price-summary .now span{ color:var(--cream); }
+.pay-option{ border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:14px; }
+.pay-option h3{ font-size:14px; letter-spacing:1px; text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
+@media(max-width:500px){ .price-summary b{ font-size:19px; } }
 </style>
 </head>
 <body>
@@ -180,6 +192,7 @@ footer a{ color:rgba(253,246,238,.6); text-decoration:none; margin:0 8px; }
     <h1 id="wsName">Записване</h1>
     <div class="date" id="wsDate"></div>
     <div class="details" id="wsDetails">Варна, ул. Никола Вапцаров 9 (Ботаника бар) | Продължителност: ~2 часа | Максимум 6 участника</div>
+    <div class="price-line" id="wsPrice">Цена на работилницата: 39 €<small>Капаро 20 € при записване + 19 € на място в деня на работилницата</small></div>
   </div>
 
   <!-- СТЪПКА 1: ФОРМА -->
@@ -213,21 +226,27 @@ footer a{ color:rgba(253,246,238,.6); text-decoration:none; margin:0 8px; }
   <div class="step-card" id="step2Card">
     <div id="step2Inner">
       <h2><span class="step-num">2</span>Плати капаро 20 €</h2>
-      <p style="font-size:14px;color:var(--muted);margin-bottom:20px;line-height:1.7;">
-        Мястото ти е запазено след плащане на капарото. Остатъкът от 19 € се заплаща на място в деня на работилницата.
+      <p style="font-size:14px;color:var(--muted);margin-bottom:18px;line-height:1.7;">
+        Мястото ти е запазено след плащане на капарото. Избери как да го платиш:
       </p>
 
-      <a class="pay-btn" id="payBtn" href="#" onclick="trackPay()">Плати с карта — 20 €</a>
-      <p class="pay-note">Сигурно плащане през myPOS. Ще бъдеш пренасочен/а към защитена страница.</p>
+      <div class="pay-option">
+        <h3>Вариант 1 — с карта</h3>
+        <a class="pay-btn" id="payBtn" href="#" onclick="trackPay()">Плати капаро с карта — 20 €</a>
+        <p class="pay-note">Сигурно плащане през myPOS. Ще бъдеш пренасочен/а към защитена страница.</p>
+      </div>
 
-      <div class="divider-or">или</div>
-
-      <div class="bank-details">
-        <b>Банков превод:</b>
-        Титуляр: Елеганса ЕООД<br>
-        IBAN: BG17INTF40012092397597<br>
-        Банка: iCard AD<br>
-        Основание: Капаро + твоето име + датата на работилницата
+      <div class="pay-option">
+        <h3>Вариант 2 — банков превод</h3>
+        <div class="bank-details">
+          Титуляр: Елеганса ЕООД<br>
+          IBAN: BG17INTF40012092397597<br>
+          Банка: iCard AD<br>
+          BIC: INTFBGSF<br>
+          Сума: 20 €<br>
+          Основание: Капаро + твоето име + датата на работилницата
+        </div>
+        <p class="pay-note" style="margin-top:10px;">След превода ни пиши на 0885 442 821 или eleganssastudio@gmail.com, за да потвърдим мястото ти.</p>
       </div>
 
       <div class="voucher-toggle">
@@ -324,6 +343,7 @@ var WORKSHOPS = {
   },
   'albums-17jan-duo': {
     name: 'Хранилище за двама (майка и дете)',
+    price: '39 € за двойка',
     date: '17 януари | 11:00',
     badge: 'РАБОТИЛНИЦА 03',
     badgeColor: '#3d4a34',
@@ -357,6 +377,8 @@ if (ws) {
   document.getElementById('wsName').textContent = ws.name;
   document.getElementById('wsDate').textContent = ws.date;
   if (ws.spots) { var d = document.getElementById('wsDetails'); d.textContent = d.textContent.replace('Максимум 6 участника', ws.spots); }
+  var priceText = ws.price || '39 €';
+  document.getElementById('wsPrice').innerHTML = 'Цена на работилницата: ' + priceText + '<small>Капаро 20 € при записване + 19 € на място в деня на работилницата</small>';
   document.getElementById('wsHidden').value = ws.name + ' — ' + ws.date;
   document.getElementById('payBtn').href = ws.payLink;
   document.title = 'Запазване: ' + ws.name + ' ' + ws.date + ' | Eleganssa Studio';
