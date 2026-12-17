@@ -144,7 +144,10 @@ h2{ font-family:"Playfair Display",serif; font-size:32px; margin-top:60px; color
 .btn-jes{ display:inline-block; background:var(--cream); color:var(--card-jes); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
 .btn-can{ display:inline-block; background:var(--cream); color:var(--card-can); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
 .edition-img{ display:block; width:calc(100% + 60px); margin:-30px -30px 18px; aspect-ratio:3/2; object-fit:cover; border-radius:22px 22px 0 0; }
-    #schedule-jes .edition-img{aspect-ratio:1/1}
+    #schedule-jes .edition-img,#schedule-can .edition-img{aspect-ratio:1/1}
+    .candle-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+    .candle-gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block}
+    @media(max-width:700px){.candle-gallery{grid-template-columns:repeat(2,1fr)}}
 .edition-name{ font-family:"Playfair Display",serif; font-size:22px; letter-spacing:1.5px; margin:0 0 4px !important; color:var(--gold) !important; }
 @media(min-width:601px){ #schedule-alb .grid{ grid-template-columns:repeat(2,1fr); } }
 .btn-alb{ display:inline-block; background:var(--cream); color:var(--card-alb); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
@@ -579,6 +582,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <h2>ГРАФИК И ЗАПИСВАНЕ</h2>
     <div class="grid">
       <div class="schedule-card-can">
+        <img class="edition-img" src="images/candle-card.jpg" alt="Ароматна соева свещ" loading="lazy">
         <p class="edition-name">Ароматна соева свещ</p>
         <h3>23 януари | 11:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -589,6 +593,20 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>ПРОЦЕСЪТ — СТЪПКА ПО СТЪПКА</h2>
+    <div class="process">
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step1.jpg" alt="Стъпка 1" loading="lazy"></div><div class="text-box-can"><span>1</span><h3>Избери аромат</h3><p>Ванилия, лавандула, цитрус - или просто твоя.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step2.jpg" alt="Стъпка 2" loading="lazy"></div><div class="text-box-can"><span>2</span><h3>Разтопи восъка</h3><p>Загряваш до точната температура.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step3.jpg" alt="Стъпка 3" loading="lazy"></div><div class="text-box-can"><span>3</span><h3>Добави цвят</h3><p>По желание с восъчни бои.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step4.jpg" alt="Стъпка 4" loading="lazy"></div><div class="text-box-can"><span>4</span><h3>Добави аромат</h3><p>Точното количество в точния момент.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step5.jpg" alt="Стъпка 5" loading="lazy"></div><div class="text-box-can"><span>5</span><h3>Постави фитила</h3><p>Центриран фитил = равномерно горене.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step6.jpg" alt="Стъпка 6" loading="lazy"></div><div class="text-box-can"><span>6</span><h3>Излей восъка</h3><p>Бавно и равномерно.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step7.jpg" alt="Стъпка 7" loading="lazy"></div><div class="text-box-can"><span>7</span><h3>Изчакай да стегне</h3><p>30-40 мин. Не местиш, не докосваш.</p></div></div>
+      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step8.jpg" alt="Стъпка 8" loading="lazy"></div><div class="text-box-can"><span>8</span><h3>Подрежи фитила</h3><p>До 5-6 мм за чист пламък.</p></div></div>
     </div>
   </section>
 
@@ -605,6 +623,16 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     </ul>
   </section>
   
+  <section class="container">
+    <h2>СВЕЩИ ОТ НАШИТЕ РАБОТИЛНИЦИ</h2>
+    <div class="candle-gallery">
+      <img src="images/candle-g1.jpg" alt="Две свещи с капаци Eleganssa Studio" loading="lazy">
+      <img src="images/candle-g2.jpg" alt="Розова соева свещ" loading="lazy">
+      <img src="images/candle-g3.jpg" alt="Синьо-сива соева свещ" loading="lazy">
+      <img src="images/candle-g5.jpg" alt="Кремава соева свещ" loading="lazy">
+    </div>
+    <p style="text-align:center;font-size:14px;opacity:.8;margin-top:14px;">Цветът и ароматът са по твой избор.</p>
+  </section>
   <section class="container">
     <h2>ОТЗИВИ</h2>
     <div class="grid">
@@ -830,15 +858,15 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <p class="lead">Нямаш време за цяла работилница, но искаш да пипнеш материалите? Заповядай за кратка мини сесия — сам избираш какво да направиш на място, а цената варира от 18 до 25 € според избора.</p>
 
     <div class="mini-schedule-note" style="display:block; max-width:520px; margin:0 auto 28px;">
-      <b>Кога:</b> вторник – петък, 11:00 – 18:00 (на всеки кръгъл час)<br>
+      <b>Кога:</b> вторник – петък, от 11:00 до 18:00 — без уточнен час, заповядай когато ти е удобно<br>
       <b>Продължителност:</b> около 55–60 минути<br>
-      <b>Участници:</b> максимум 4 човека на слот<br>
-      <b>Как:</b> изпращаш заявка за предпочитан ден и час — потвърждаваме бързо<br>
+      <b>Участници:</b> малки групи, максимум 4 човека едновременно<br>
+      <b>Как:</b> просто заповядай — при въпроси се свържи с нас предварително<br>
       <b>Плащане:</b> на място, според избрания продукт
     </div>
 
     <div>
-      <a class="mini-btn" href="mini-workshop.html">Заяви час →</a>
+      <a class="mini-btn" href="mini-workshop.html">Научи повече →</a>
     </div>
   </div>
 </div>
