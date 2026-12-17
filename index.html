@@ -148,6 +148,10 @@ h2{ font-family:"Playfair Display",serif; font-size:32px; margin-top:60px; color
     @media(max-width:900px){.candle-gallery{grid-template-columns:repeat(2,1fr);gap:16px}}
 .edition-name{ font-family:"Playfair Display",serif; font-size:22px; letter-spacing:1.5px; margin:0 0 4px !important; color:var(--gold) !important; }
 
+.price-box{ margin:14px 0 6px; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,.14); }
+.price-total{ display:block; font-family:"Playfair Display",serif; font-size:22px; color:var(--gold); }
+.price-split{ display:block; font-size:13.5px; line-height:1.5; color:var(--cream); margin-top:3px; }
+
 /* ── ЕДИН ОБЩ ВИД НА КАРТИТЕ: снимка отгоре, текст отдолу, цвят на секцията ── */
 .card-body{ padding:22px 26px 26px; }
 .card-photo{ color:var(--cream); border-radius:22px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.12); }
@@ -456,10 +460,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-jes" href="zapis.html?workshop=jesmonite-17jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-jes" href="zapis.html?workshop=jesmonite-17jan">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-jes">
@@ -470,10 +472,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-jes" href="zapis.html?workshop=jesmonite-23jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-jes" href="zapis.html?workshop=jesmonite-23jan">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-jes">
@@ -485,10 +485,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-jes" href="zapis.html?workshop=jesmonite-31jan-diffuser">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-jes" href="zapis.html?workshop=jesmonite-31jan-diffuser">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-jes">
@@ -499,10 +497,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-jes" href="zapis.html?workshop=jesmonite-31jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-jes" href="zapis.html?workshop=jesmonite-31jan">Запази място</a>
         </div>
       </div>
     </div>
@@ -566,12 +562,13 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="cta-jes">
       <h2>ЗАПИШИ СЕ ЗА JESMONITE</h2>
       <p>Избери дата и запази място — групите са малки и се запълват бързо.</p>
-      <p style="font-size:14px;opacity:.8;margin-bottom:4px;">Капаро 20 € сега + 19 € на място при работилницата.</p>
+      <p style="font-size:20px;font-weight:700;margin-bottom:4px;">Цена на работилницата: 39 €</p>
+      <p style="font-size:15px;margin-bottom:8px;">Капаро 20 € при записване + 19 € на място в деня на работилницата.</p>
       <div class="cta-btns">
-        <a class="cta-solid-jes" href="zapis.html?workshop=jesmonite-17jan">17 януари | Ваза / Подложка — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=jesmonite-23jan">23 януари | Ваза / Подложка — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=jesmonite-31jan-diffuser">31 януари | Дифузер в съд от Jesmonite — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=jesmonite-31jan">31 януари | Ваза / Подложка — 20 €</a>
+        <a class="cta-solid-jes" href="zapis.html?workshop=jesmonite-17jan">17 януари | Ваза / Подложка — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=jesmonite-23jan">23 януари | Ваза / Подложка — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=jesmonite-31jan-diffuser">31 януари | Дифузер в съд от Jesmonite — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=jesmonite-31jan">31 януари | Ваза / Подложка — 39 €</a>
       </div>
       <p style="margin-top:18px;font-size:13px;opacity:.8;">Варна, ул. Никола Вапцаров 9 (Ботаника бар) | 0885 442 821 | eleganssastudio@gmail.com</p>
     </div>
@@ -602,17 +599,15 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <h2>ГРАФИК И ЗАПИСВАНЕ</h2>
     <div class="grid">
       <div class="schedule-card-can">
-        <img class="edition-img" src="images/candle-card.jpg" alt="Ароматна соева свещ" loading="lazy">
+        <img class="edition-img" src="images/candle-card.jpg" alt="Две соеви свещи с капаци Eleganssa Studio" loading="lazy">
         <div class="card-body">
         <p class="edition-name">Ароматна соева свещ</p>
         <h3>23 януари | 11:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-can" href="zapis.html?workshop=svesht-23jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-can" href="zapis.html?workshop=svesht-23jan">Запази място</a>
         </div>
       </div>
     </div>
@@ -648,7 +643,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
   <section class="container">
     <h2>СВЕЩИ ОТ НАШИТЕ РАБОТИЛНИЦИ</h2>
     <div class="candle-gallery">
-      <div class="card-photo can"><img src="images/candle-g1.jpg" alt="Две свещи с капаци Eleganssa Studio" loading="lazy"></div>
+      <div class="card-photo can"><img src="images/candle-g1.jpg" alt="Запалена соева свещ" loading="lazy"></div>
       <div class="card-photo can"><img src="images/candle-g2.jpg" alt="Розова соева свещ" loading="lazy"></div>
       <div class="card-photo can"><img src="images/candle-g3.jpg" alt="Синьо-сива соева свещ" loading="lazy"></div>
       <div class="card-photo can"><img src="images/candle-g5.jpg" alt="Кремава соева свещ" loading="lazy"></div>
@@ -676,9 +671,10 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="cta-can">
       <h2>ЗАПИШИ СЕ ЗА СОЕВА СВЕЩ</h2>
       <p>Избери дата и запази място — групите са малки и се запълват бързо.</p>
-      <p style="font-size:14px;opacity:.8;margin-bottom:4px;">Капаро 20 € сега + 19 € на място при работилницата.</p>
+      <p style="font-size:20px;font-weight:700;margin-bottom:4px;">Цена на работилницата: 39 €</p>
+      <p style="font-size:15px;margin-bottom:8px;">Капаро 20 € при записване + 19 € на място в деня на работилницата.</p>
       <div class="cta-btns">
-        <a class="cta-solid-can" href="zapis.html?workshop=svesht-23jan">23 януари | Ароматна соева свещ — 20 €</a>
+        <a class="cta-solid-can" href="zapis.html?workshop=svesht-23jan">23 януари | Ароматна соева свещ — 39 €</a>
       </div>
       <p style="margin-top:18px;font-size:13px;opacity:.8;">Варна, ул. Никола Вапцаров 9 (Ботаника бар) | 0885 442 821 | eleganssastudio@gmail.com</p>
     </div>
@@ -726,10 +722,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-22dec">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-22dec">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -740,10 +734,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-29dec">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-29dec">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -755,10 +747,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-08jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-08jan">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -770,10 +760,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-15jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-15jan">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -786,10 +774,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 4 двойки</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-17jan-duo">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 € за двойка</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-17jan-duo">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -801,10 +787,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-19jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-19jan">Запази място</a>
         </div>
       </div>
       <div class="schedule-card-alb">
@@ -816,10 +800,8 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
         <p>Продължителност: ~2 часа</p>
         <p class="spots">Максимум 6 участника</p>
-        <a class="btn-alb" href="zapis.html?workshop=albums-26jan">
-          Запази място — капаро 20 €
-        </a>
-        <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        <div class="price-box"><span class="price-total">Цена: 39 €</span><span class="price-split">Капаро 20 € при записване + 19 € на място в деня на работилницата</span></div>
+        <a class="btn-alb" href="zapis.html?workshop=albums-26jan">Запази място</a>
         </div>
       </div>
     </div>
@@ -850,15 +832,16 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="cta-alb">
       <h2>ЗАПИШИ СЕ ЗА „ХРАНИЛИЩЕ ЗА СПОМЕНИ"</h2>
       <p>Групата е малка и местата се запълват бързо.</p>
-      <p style="font-size:14px;opacity:.8;margin-bottom:4px;">Капаро 20 € сега + 19 € на място при работилницата.</p>
+      <p style="font-size:20px;font-weight:700;margin-bottom:4px;">Цена на работилницата: 39 €</p>
+      <p style="font-size:15px;margin-bottom:8px;">Капаро 20 € при записване + 19 € на място в деня на работилницата.</p>
       <div class="cta-btns">
-        <a class="cta-solid-alb" href="zapis.html?workshop=albums-22dec">22 декември | CHILDHOOD EDITION — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-29dec">29 декември | BECOMING HER EDITION — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-08jan">08 януари | Момичешка вечер — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-15jan">15 януари | Зимен уют — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-17jan-duo">17 януари | Хранилище за двама — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-19jan">19 януари | Обратно в детството — 20 €</a>
-        <a class="cta-outline" href="zapis.html?workshop=albums-26jan">26 януари | Жената в мен — 20 €</a>
+        <a class="cta-solid-alb" href="zapis.html?workshop=albums-22dec">22 декември | CHILDHOOD EDITION — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-29dec">29 декември | BECOMING HER EDITION — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-08jan">08 януари | Момичешка вечер — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-15jan">15 януари | Зимен уют — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-17jan-duo">17 януари | Хранилище за двама — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-19jan">19 януари | Обратно в детството — 39 €</a>
+        <a class="cta-outline" href="zapis.html?workshop=albums-26jan">26 януари | Жената в мен — 39 €</a>
       </div>
       <p style="margin-top:18px;font-size:13px;opacity:.8;">Варна, ул. Никола Вапцаров 9 (Ботаника бар) | 0885 442 821 | eleganssastudio@gmail.com</p>
     </div>
