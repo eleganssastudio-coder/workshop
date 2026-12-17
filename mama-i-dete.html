@@ -158,6 +158,12 @@ footer a{ color:rgba(253,246,238,.6); text-decoration:none; margin:0 8px; }
     <p>Облечете дрехи, които не ви е жал да изцапате. Останалото го има — кафе, чай и добро настроение.</p>
   </div>
 
+  <div class="info-card" id="closedBox" style="display:none;text-align:center;">
+    <h2>Работилницата вече се проведе</h2>
+    <p>Благодарим на всички, които дойдоха! Записването за тази дата е приключило. Вижте какво предстои в студиото:</p>
+    <p><a href="index.html" style="color:var(--dark);font-weight:700;">Към всички работилници →</a></p>
+  </div>
+
   <!-- ФОРМА -->
   <div class="step-card" id="zapis">
     <h2>Запази място</h2>
@@ -266,6 +272,15 @@ footer a{ color:rgba(253,246,238,.6); text-decoration:none; margin:0 8px; }
   var src = 'direct';
   try { src = new URLSearchParams(location.search).get('source') || 'direct'; } catch(e){}
   document.getElementById('srcField').value = src;
+
+  // автоматично затваряне на записването след края на работилницата (10.01.2027, 14:00 ч.)
+  var EVENT_END = new Date('2027-01-10T14:00:00+02:00');
+  if (new Date() > EVENT_END) {
+    document.getElementById('zapis').style.display = 'none';
+    document.getElementById('closedBox').style.display = 'block';
+    var bd = document.querySelector('.hero-badge'); if (bd) bd.textContent = 'ПРИКЛЮЧИЛО';
+    return;
+  }
 
   var form = document.getElementById('freeForm');
   form.addEventListener('submit', function(e){
