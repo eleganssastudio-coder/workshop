@@ -110,7 +110,7 @@ h2{ font-family:"Playfair Display",serif; font-size:32px; margin-top:60px; color
 .card-light-can{ background:var(--card-light-can); border-radius:22px; }
 .card-light-alb{ background:var(--card-light-alb); border-radius:22px; }
 
-.grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; align-items:start; }
+.grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; align-items:stretch; }
 @media(max-width:900px){ .grid{ grid-template-columns:repeat(2,1fr); } }
 @media(max-width:600px){ .grid{ grid-template-columns:1fr; } }
 
@@ -136,19 +136,31 @@ h2{ font-family:"Playfair Display",serif; font-size:32px; margin-top:60px; color
 .text-box-can span{ font-family:"Playfair Display"; font-size:48px; color:var(--dark); }
 .text-box-jes h3,.text-box-can h3{ color:var(--dark); margin-top:4px; }
 
-.schedule-card-jes{ background:var(--card-jes); color:var(--cream); border-radius:22px; padding:30px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
-.schedule-card-can{ background:var(--card-can); color:var(--cream); border-radius:22px; padding:30px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
-.schedule-card-alb{ background:var(--card-alb); color:var(--cream); border-radius:22px; padding:30px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.schedule-card-jes{ background:var(--card-jes); color:var(--cream); border-radius:22px; padding:0; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.schedule-card-can{ background:var(--card-can); color:var(--cream); border-radius:22px; padding:0; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.schedule-card-alb{ background:var(--card-alb); color:var(--cream); border-radius:22px; padding:0; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.12); }
 .schedule-card-jes h3,.schedule-card-can h3,.schedule-card-alb h3{ color:var(--cream); margin-top:0; font-family:"Playfair Display",serif; font-size:21px; }
 .schedule-card-jes p,.schedule-card-can p,.schedule-card-alb p{ color:var(--cream); margin:5px 0; }
 .btn-jes{ display:inline-block; background:var(--cream); color:var(--card-jes); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
 .btn-can{ display:inline-block; background:var(--cream); color:var(--card-can); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
-.edition-img{ display:block; width:calc(100% + 60px); margin:-30px -30px 18px; aspect-ratio:3/2; object-fit:cover; border-radius:22px 22px 0 0; }
-    #schedule-jes .edition-img,#schedule-can .edition-img{aspect-ratio:1/1}
-    .candle-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
-    .candle-gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block}
-    @media(max-width:700px){.candle-gallery{grid-template-columns:repeat(2,1fr)}}
+.edition-img{ display:block; width:100%; margin:0; aspect-ratio:1/1; object-fit:cover; border-radius:0; }
+    .candle-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:6px}
+    @media(max-width:900px){.candle-gallery{grid-template-columns:repeat(2,1fr);gap:16px}}
 .edition-name{ font-family:"Playfair Display",serif; font-size:22px; letter-spacing:1.5px; margin:0 0 4px !important; color:var(--gold) !important; }
+
+/* ── ЕДИН ОБЩ ВИД НА КАРТИТЕ: снимка отгоре, текст отдолу, цвят на секцията ── */
+.card-body{ padding:22px 26px 26px; }
+.card-photo{ color:var(--cream); border-radius:22px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.card-photo.jes{ background:var(--card-jes); }
+.card-photo.can{ background:var(--card-can); }
+.card-photo.alb{ background:var(--card-alb); }
+.card-photo>img{ display:block; width:100%; aspect-ratio:1/1; object-fit:cover; }
+.card-photo .card-body{ padding:20px 22px 24px; }
+.card-photo h3{ font-family:"Playfair Display",serif; font-size:19px; margin:0 0 8px; color:var(--cream); }
+.card-photo p{ font-size:14px; line-height:1.65; margin:0; color:var(--cream); opacity:.92; }
+.card-num{ display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:var(--gold); color:var(--dark); font-weight:700; font-family:"Playfair Display",serif; margin-bottom:10px; }
+.steps-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+@media(max-width:900px){ .steps-grid{ grid-template-columns:repeat(2,1fr); gap:16px; } .card-photo .card-body{ padding:16px 16px 20px; } .card-photo h3{ font-size:17px; } .card-photo p{ font-size:13px; } }
 @media(min-width:601px){ #schedule-alb .grid{ grid-template-columns:repeat(2,1fr); } }
 .btn-alb{ display:inline-block; background:var(--cream); color:var(--card-alb); font-weight:700; padding:13px 28px; border-radius:40px; text-decoration:none; margin-top:16px; font-size:14px; }
 .spots{ font-size:12px; color:rgba(253,246,238,.65); margin-top:6px; }
@@ -162,9 +174,9 @@ h2{ font-family:"Playfair Display",serif; font-size:32px; margin-top:60px; color
 ul{ padding:0; list-style:none; }
 li{ margin:14px 0; font-size:17px; text-align:left; }
 
-.review-jes{ background:var(--card-jes); color:var(--cream); border-radius:20px; padding:25px; }
-.review-can{ background:var(--card-can); color:var(--cream); border-radius:20px; padding:25px; }
-.review-alb{ background:var(--card-alb); color:var(--cream); border-radius:20px; padding:25px; }
+.review-jes{ background:var(--card-jes); color:var(--cream); border-radius:22px; padding:25px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.review-can{ background:var(--card-can); color:var(--cream); border-radius:22px; padding:25px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
+.review-alb{ background:var(--card-alb); color:var(--cream); border-radius:22px; padding:25px; box-shadow:0 8px 24px rgba(0,0,0,.12); }
 .review-jes p,.review-jes b,.review-can p,.review-can b,.review-alb p,.review-alb b{ color:var(--cream); }
 .stars-jes{ color:var(--gold); font-size:17px; margin-bottom:7px; }
 .stars-can{ color:var(--gold); font-size:17px; margin-bottom:7px; }
@@ -438,6 +450,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="grid">
       <div class="schedule-card-jes">
         <img class="edition-img" src="images/vase-tray-sq.jpg" alt="Ваза / Подложка" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Ваза / Подложка</p>
         <h3>17 януари | 15:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -447,9 +460,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-jes">
         <img class="edition-img" src="images/vase-tray-sq.jpg" alt="Ваза / Подложка" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Ваза / Подложка</p>
         <h3>23 януари | 15:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -459,9 +474,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-jes">
         <img class="edition-img" src="images/diffuser-clean-sq.jpg" alt="Дифузер в съд от Jesmonite" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Дифузер в съд от Jesmonite</p>
         <h3>31 януари | 11:00</h3>
         <p style="font-size:13px;">Правиш съд от Jesmonite и приготвяш течност-концентрат за дифузер с аромат по твой избор.</p>
@@ -472,9 +489,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-jes">
         <img class="edition-img" src="images/vase-tray-sq.jpg" alt="Ваза / Подложка" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Ваза / Подложка</p>
         <h3>31 януари | 15:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -484,21 +503,22 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="container">
     <h2>ПРОЦЕСЪТ — СТЪПКА ПО СТЪПКА</h2>
-    <div class="process">
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step1.jpg"></div><div class="text-box-jes"><span>1</span><h3>Избери форма</h3><p>Ваза, кашпа, подложка...</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step2.jpg"></div><div class="text-box-jes"><span>2</span><h3>Подготви формата</h3><p>Почисти и сложи на равна повърхност.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step3.jpg"></div><div class="text-box-jes"><span>3</span><h3>Смесваш Jesmonite</h3><p>Прах + течност в точно съотношение.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step4.jpg"></div><div class="text-box-jes"><span>4</span><h3>Добавяш цвят</h3><p>Пигменти - малко = пастел, повече = наситен.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step5.jpg"></div><div class="text-box-jes"><span>5</span><h3>Избираш техника</h3><p>Marbling, layering или solid color.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step6.jpg"></div><div class="text-box-jes"><span>6</span><h3>Изливаш формата</h3><p>Бавно и равномерно за по-малко мехури.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step7.jpg"></div><div class="text-box-jes"><span>7</span><h3>Изчакваш</h3><p>20–30 мин. Не докосваш.</p></div></div>
-      <div class="process-card-jes"><div class="photo-box"><img src="images/step8.jpg"></div><div class="text-box-jes"><span>8</span><h3>Финиш</h3><p>Изваждаш и полираш — гладка повърхност.</p></div></div>
+    <div class="steps-grid">
+      <div class="card-photo jes"><img src="images/step1.jpg" alt="Стъпка 1: Избери форма" loading="lazy"><div class="card-body"><span class="card-num">1</span><h3>Избери форма</h3><p>Ваза, кашпа, подложка...</p></div></div>
+      <div class="card-photo jes"><img src="images/step2.jpg" alt="Стъпка 2: Подготви формата" loading="lazy"><div class="card-body"><span class="card-num">2</span><h3>Подготви формата</h3><p>Почисти и сложи на равна повърхност.</p></div></div>
+      <div class="card-photo jes"><img src="images/step3.jpg" alt="Стъпка 3: Смесваш Jesmonite" loading="lazy"><div class="card-body"><span class="card-num">3</span><h3>Смесваш Jesmonite</h3><p>Прах + течност в точно съотношение.</p></div></div>
+      <div class="card-photo jes"><img src="images/step4.jpg" alt="Стъпка 4: Добавяш цвят" loading="lazy"><div class="card-body"><span class="card-num">4</span><h3>Добавяш цвят</h3><p>Пигменти - малко = пастел, повече = наситен.</p></div></div>
+      <div class="card-photo jes"><img src="images/step5.jpg" alt="Стъпка 5: Избираш техника" loading="lazy"><div class="card-body"><span class="card-num">5</span><h3>Избираш техника</h3><p>Marbling, layering или solid color.</p></div></div>
+      <div class="card-photo jes"><img src="images/step6.jpg" alt="Стъпка 6: Изливаш формата" loading="lazy"><div class="card-body"><span class="card-num">6</span><h3>Изливаш формата</h3><p>Бавно и равномерно за по-малко мехури.</p></div></div>
+      <div class="card-photo jes"><img src="images/step7.jpg" alt="Стъпка 7: Изчакваш" loading="lazy"><div class="card-body"><span class="card-num">7</span><h3>Изчакваш</h3><p>20–30 мин. Не докосваш.</p></div></div>
+      <div class="card-photo jes"><img src="images/step8.jpg" alt="Стъпка 8: Финиш" loading="lazy"><div class="card-body"><span class="card-num">8</span><h3>Финиш</h3><p>Изваждаш и полираш — гладка повърхност.</p></div></div>
      </div>
   </section>
   <section class="container" style="text-align:left;">
@@ -517,12 +537,12 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
   <section class="container">
     <h2>ГОТОВИ ТВОРЕНИЯ</h2>
     <div class="grid">
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product1.jpg"></div>
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product2.jpg"></div>
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product3.jpg"></div>
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product4.jpg"></div>
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product5.jpg"></div>
-      <div class="card-light-jes" style="padding:16px;overflow:hidden;"><img style="width:100%;height:260px;object-fit:cover;border-radius:12px;" src="images/product6.jpg"></div>
+      <div class="card-photo jes"><img src="images/product1.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
+      <div class="card-photo jes"><img src="images/product2.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
+      <div class="card-photo jes"><img src="images/product3.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
+      <div class="card-photo jes"><img src="images/product4.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
+      <div class="card-photo jes"><img src="images/product5.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
+      <div class="card-photo jes"><img src="images/product6.jpg" alt="Готово творение от Jesmonite" loading="lazy"></div>
     </div>
   </section>
   <section class="container">
@@ -583,6 +603,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="grid">
       <div class="schedule-card-can">
         <img class="edition-img" src="images/candle-card.jpg" alt="Ароматна соева свещ" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Ароматна соева свещ</p>
         <h3>23 януари | 11:00</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -592,21 +613,22 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="container">
     <h2>ПРОЦЕСЪТ — СТЪПКА ПО СТЪПКА</h2>
-    <div class="process">
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step1.jpg" alt="Стъпка 1" loading="lazy"></div><div class="text-box-can"><span>1</span><h3>Избери аромат</h3><p>Ванилия, лавандула, цитрус - или просто твоя.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step2.jpg" alt="Стъпка 2" loading="lazy"></div><div class="text-box-can"><span>2</span><h3>Разтопи восъка</h3><p>Загряваш до точната температура.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step3.jpg" alt="Стъпка 3" loading="lazy"></div><div class="text-box-can"><span>3</span><h3>Добави цвят</h3><p>По желание с восъчни бои.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step4.jpg" alt="Стъпка 4" loading="lazy"></div><div class="text-box-can"><span>4</span><h3>Добави аромат</h3><p>Точното количество в точния момент.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step5.jpg" alt="Стъпка 5" loading="lazy"></div><div class="text-box-can"><span>5</span><h3>Постави фитила</h3><p>Центриран фитил = равномерно горене.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step6.jpg" alt="Стъпка 6" loading="lazy"></div><div class="text-box-can"><span>6</span><h3>Излей восъка</h3><p>Бавно и равномерно.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step7.jpg" alt="Стъпка 7" loading="lazy"></div><div class="text-box-can"><span>7</span><h3>Изчакай да стегне</h3><p>30-40 мин. Не местиш, не докосваш.</p></div></div>
-      <div class="process-card-can"><div class="photo-box"><img src="images/candle-step8.jpg" alt="Стъпка 8" loading="lazy"></div><div class="text-box-can"><span>8</span><h3>Подрежи фитила</h3><p>До 5-6 мм за чист пламък.</p></div></div>
+    <div class="steps-grid">
+      <div class="card-photo can"><img src="images/candle-step1.jpg" alt="Стъпка 1: Избери аромат" loading="lazy"><div class="card-body"><span class="card-num">1</span><h3>Избери аромат</h3><p>Ванилия, лавандула, цитрус - или просто твоя.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step2.jpg" alt="Стъпка 2: Разтопи восъка" loading="lazy"><div class="card-body"><span class="card-num">2</span><h3>Разтопи восъка</h3><p>Загряваш до точната температура.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step3.jpg" alt="Стъпка 3: Добави цвят" loading="lazy"><div class="card-body"><span class="card-num">3</span><h3>Добави цвят</h3><p>По желание с восъчни бои.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step4.jpg" alt="Стъпка 4: Добави аромат" loading="lazy"><div class="card-body"><span class="card-num">4</span><h3>Добави аромат</h3><p>Точното количество в точния момент.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step5.jpg" alt="Стъпка 5: Постави фитила" loading="lazy"><div class="card-body"><span class="card-num">5</span><h3>Постави фитила</h3><p>Центриран фитил = равномерно горене.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step6.jpg" alt="Стъпка 6: Излей восъка" loading="lazy"><div class="card-body"><span class="card-num">6</span><h3>Излей восъка</h3><p>Бавно и равномерно.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step7.jpg" alt="Стъпка 7: Изчакай да стегне" loading="lazy"><div class="card-body"><span class="card-num">7</span><h3>Изчакай да стегне</h3><p>30-40 мин. Не местиш, не докосваш.</p></div></div>
+      <div class="card-photo can"><img src="images/candle-step8.jpg" alt="Стъпка 8: Подрежи фитила" loading="lazy"><div class="card-body"><span class="card-num">8</span><h3>Подрежи фитила</h3><p>До 5-6 мм за чист пламък.</p></div></div>
     </div>
   </section>
 
@@ -626,10 +648,10 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
   <section class="container">
     <h2>СВЕЩИ ОТ НАШИТЕ РАБОТИЛНИЦИ</h2>
     <div class="candle-gallery">
-      <img src="images/candle-g1.jpg" alt="Две свещи с капаци Eleganssa Studio" loading="lazy">
-      <img src="images/candle-g2.jpg" alt="Розова соева свещ" loading="lazy">
-      <img src="images/candle-g3.jpg" alt="Синьо-сива соева свещ" loading="lazy">
-      <img src="images/candle-g5.jpg" alt="Кремава соева свещ" loading="lazy">
+      <div class="card-photo can"><img src="images/candle-g1.jpg" alt="Две свещи с капаци Eleganssa Studio" loading="lazy"></div>
+      <div class="card-photo can"><img src="images/candle-g2.jpg" alt="Розова соева свещ" loading="lazy"></div>
+      <div class="card-photo can"><img src="images/candle-g3.jpg" alt="Синьо-сива соева свещ" loading="lazy"></div>
+      <div class="card-photo can"><img src="images/candle-g5.jpg" alt="Кремава соева свещ" loading="lazy"></div>
     </div>
     <p style="text-align:center;font-size:14px;opacity:.8;margin-top:14px;">Цветът и ароматът са по твой избор.</p>
   </section>
@@ -686,30 +708,9 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <h2 style="text-align:center;">ТРИ СПЕЦИАЛНИ МОМЕНТА</h2>
     <p style="text-align:center;margin-bottom:18px;">Освен творчество сме ти подготвили и няколко специални момента.</p>
     <div class="steps-alb">
-      <div class="step-alb-card">
-        <div class="step-alb-photo"><img src="images/moment-fortune.jpg" alt="Късмети с въпроси"></div>
-        <div class="step-alb-body">
-          <span class="step-alb-num">1</span>
-          <h3>Късмети с въпроси</h3>
-          <p>Ще изтеглиш въпрос, който ще те накара да се усмихнеш, да си припомниш хубав момент или да погледнеш на себе си от малко по-различен ъгъл.</p>
-        </div>
-      </div>
-      <div class="step-alb-card">
-        <div class="step-alb-photo"><img src="images/moment-letter.jpg" alt="Писмо до себе си"></div>
-        <div class="step-alb-body">
-          <span class="step-alb-num">2</span>
-          <h3>Писмо до себе си</h3>
-          <p>Ще получиш специален плик, в който да напишеш лично послание до себе си, свързано с темата на работилницата. Мисъл, мечта, обещание или нещо, което искаш да си припомниш в бъдеще.</p>
-        </div>
-      </div>
-      <div class="step-alb-card">
-        <div class="step-alb-photo"><img src="images/moment-wish.jpg" alt="Пожелание за непознато момиче"></div>
-        <div class="step-alb-body">
-          <span class="step-alb-num">3</span>
-          <h3>Пожелание за непознато момиче</h3>
-          <p>Ще оставиш мило пожелание за друга участничка, а в замяна ще получиш такова от някой, когото може би срещаш за първи път.</p>
-        </div>
-      </div>
+      <div class="card-photo alb"><img src="images/moment-fortune.jpg" alt="Късмети с въпроси" loading="lazy"><div class="card-body"><span class="card-num">1</span><h3>Късмети с въпроси</h3><p>Ще изтеглиш въпрос, който ще те накара да се усмихнеш, да си припомниш хубав момент или да погледнеш на себе си от малко по-различен ъгъл.</p></div></div>
+      <div class="card-photo alb"><img src="images/moment-letter.jpg" alt="Писмо до себе си" loading="lazy"><div class="card-body"><span class="card-num">2</span><h3>Писмо до себе си</h3><p>Ще получиш специален плик, в който да напишеш лично послание до себе си, свързано с темата на работилницата. Мисъл, мечта, обещание или нещо, което искаш да си припомниш в бъдеще.</p></div></div>
+      <div class="card-photo alb"><img src="images/moment-wish.jpg" alt="Пожелание за непознато момиче" loading="lazy"><div class="card-body"><span class="card-num">3</span><h3>Пожелание за непознато момиче</h3><p>Ще оставиш мило пожелание за друга участничка, а в замяна ще получиш такова от някой, когото може би срещаш за първи път.</p></div></div>
     </div>
     <p style="text-align:center;margin-top:22px;">Това е време за творчество, споделяне, нови запознанства и малко повече внимание към самите нас.</p>
   </section>
@@ -719,6 +720,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
     <div class="grid">
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-childhood.jpg" alt="CHILDHOOD EDITION" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">CHILDHOOD EDITION</p>
         <h3>22 декември | 18:30</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -728,9 +730,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-dec29.jpg" alt="BECOMING HER EDITION" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">BECOMING HER EDITION</p>
         <h3>29 декември | 18:30</h3>
         <p>Варна, ул. Никола Вапцаров 9 (Ботаника бар)</p>
@@ -740,9 +744,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-girly.jpg" alt="Момичешка вечер" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Момичешка вечер</p>
         <h3>08 януари | 18:30</h3>
         <p style="font-size:13px;">Албум за спомени с гост-психолог</p>
@@ -753,9 +759,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-winter.jpg" alt="Зимен уют" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Зимен уют</p>
         <h3>15 януари | 18:30</h3>
         <p style="font-size:13px;">Албум за спомени с гост-психолог</p>
@@ -766,9 +774,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/mother-child.jpg" alt="Хранилище за двама" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Хранилище за двама</p>
         <h3>17 януари | 11:00</h3>
         <p style="font-size:13px;">Майка и дете (6–9 г.) с гост-психолог</p>
@@ -780,9 +790,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-childhood.jpg" alt="Обратно в детството" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Обратно в детството</p>
         <h3>19 януари | 18:30</h3>
         <p style="font-size:13px;">Албум за спомени с гост-психолог</p>
@@ -793,9 +805,11 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
       <div class="schedule-card-alb">
         <img class="edition-img" src="images/edition-dec29.jpg" alt="Жената в мен" loading="lazy">
+        <div class="card-body">
         <p class="edition-name">Жената в мен</p>
         <h3>26 януари | 18:30</h3>
         <p style="font-size:13px;">Албум за спомени с гост-психолог</p>
@@ -806,6 +820,7 @@ footer{ background:#2c3e50; color:var(--cream); padding:28px; text-align:center;
           Запази място — капаро 20 €
         </a>
         <p style="font-size:11px;opacity:.7;margin-top:8px;">Капарото е 20 €. Остатъкът от 19 € се заплаща на място.</p>
+        </div>
       </div>
     </div>
   </section>
